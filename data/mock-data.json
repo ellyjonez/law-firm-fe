@@ -1,0 +1,102 @@
+{
+  "menus": {
+    "main": {
+      "items": [
+        { "id": "1", "title": "Home", "url": "/", "items": [] },
+        { "id": "2", "title": "Articles", "url": "/articles", "items": [] },
+        { "id": "3", "title": "About", "url": "/about", "items": [] },
+        { "id": "4", "title": "Contact", "url": "/contact-us", "items": [] }
+      ],
+      "tree": [
+        { "id": "1", "title": "Home", "url": "/", "items": [] },
+        { "id": "2", "title": "Articles", "url": "/articles", "items": [] },
+        { "id": "3", "title": "About", "url": "/about", "items": [] },
+        { "id": "4", "title": "Contact", "url": "/contact-us", "items": [] }
+      ]
+    },
+    "footer": { "items": [] },
+    "footer-industries": { "items": [] },
+    "footer-practice-areas": { "items": [] }
+  },
+  "blocks": {
+    "footerAddress": {
+      "id": "footer-address",
+      "type": "block_content--basic",
+      "body": "<p>123 Main Street, Suite 100<br/>Anytown, CA 90210<br/>Phone: (555) 555-5555</p>"
+    }
+  },
+  "industries": [
+    {
+      "type": "taxonomy_term--industries",
+      "id": "industry-1",
+      "drupal_internal__tid": 1,
+      "name": "Technology",
+      "path": { "alias": "/industry/technology" },
+      "field_body": { "processed": "<p>Technology industry matters.</p>" }
+    },
+    {
+      "type": "taxonomy_term--industries",
+      "id": "industry-2",
+      "drupal_internal__tid": 2,
+      "name": "Healthcare",
+      "path": { "alias": "/industry/healthcare" },
+      "field_body": { "processed": "<p>Healthcare industry matters.</p>" }
+    }
+  ],
+  "topics": [
+    {
+      "type": "taxonomy_term--topics",
+      "id": "topic-1",
+      "drupal_internal__tid": 101,
+      "name": "Licensing",
+      "path": { "alias": "/topic/licensing" }
+    }
+  ],
+  "agencies": [
+    {
+      "type": "taxonomy_term--agencies",
+      "id": "agency-1",
+      "drupal_internal__tid": 201,
+      "name": "State Board",
+      "path": { "alias": "/agency/state-board" }
+    }
+  ],
+  "articles": [
+    {
+      "type": "node--article",
+      "id": "article-1",
+      "drupal_internal__nid": 1,
+      "title": "Sample Article",
+      "path": { "alias": "/article/sample-article" },
+      "body": "<p>This is a sample article for demonstration purposes. It contains placeholder content to show how the website displays articles.</p>",
+      "created": "2024-01-01T00:00:00+00:00",
+      "field_topics": [],
+      "field_industry": [],
+      "field_agency": [],
+      "field_area": [],
+      "field_documents": [],
+      "status": true
+    }
+  ],
+  "outcomes": [],
+  "pages": {
+    "/about": {
+      "type": "node--page",
+      "id": "page-about",
+      "drupal_internal__nid": 100,
+      "title": "About Us",
+      "path": { "alias": "/about" },
+      "body": { "processed": "<p>Welcome to our demo law firm website.</p>" },
+      "status": true
+    },
+    "/contact-us": {
+      "type": "node--page",
+      "id": "page-contact",
+      "drupal_internal__nid": 101,
+      "title": "Contact Us",
+      "path": { "alias": "/contact-us" },
+      "body": { "processed": "<p>Get in touch with us.</p>" },
+      "status": true
+    }
+  }
+}
